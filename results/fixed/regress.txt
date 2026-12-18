@@ -1,0 +1,143 @@
+Warning : License for product VCS-BASE-COMPILE(946) will expire within 3 days, on: 19-dec-2026.
+
+If you would like to temporarily disable this message, set 
+ the VCS_LIC_EXPIRE_WARNING environment variable to the number of days
+before expiration that you want this message to start (the minimum is 0).
+Warning : License for product VCS-BASE-COMPILE(946) will expire within 3 days, on: 19-dec-2026.
+
+If you would like to temporarily disable this message, set 
+ the VCS_LIC_EXPIRE_WARNING environment variable to the number of days
+before expiration that you want this message to start (the minimum is 0).
+/soft/ece_soft_1/synopsys/vcs_2021.09/bin/vcs: line 34614: 2682414 Segmentation fault      (core dumped) ${TOOL_HOME}/bin/cfs_ident_exec -f ${XML_INPUT_EXE} -o "${fsearchDir}/idents_tapi.xml" -o_SrcFile "${dirSrcFiles}/src_files_c" ${all_dyn_libs} > tapi_xml_writer.log
+axi_smoke_test  seed 5985497  : TEST PASSED  (32 transactions checked)
+axi_routing_test  seed 5985497  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985498  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985499  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985500  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985501  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985502  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985503  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985504  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985505  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985506  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985497  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985498  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985499  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985500  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985501  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985502  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985503  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985504  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985505  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985506  : TEST PASSED  (200 transactions checked)
+axi_boundary_test  seed 5985497  : TEST PASSED  (36 transactions checked)
+axi_decerr_test  seed 5985497  : TEST PASSED  (7 transactions checked)
+axi_unmapped_test  seed 5985497  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985498  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985499  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985500  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985501  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985502  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985503  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985504  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985505  : TEST PASSED  (200 transactions checked)
+axi_unmapped_test  seed 5985506  : TEST PASSED  (200 transactions checked)
+axi_concurrency_test  seed 5985497  : TEST PASSED  (14 transactions checked)
+URG Version S-2021.09-SP2-7                       Copyright (c) 1991 -  Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Load Failed: 
+Warning-[UCAPI-SNF] Shape Not Found
+  'Fsm' coverage shape is not there in the vdb 'simv.vdb'. Coverage of this 
+  metric will not be reported.
+  Please check if proper -cm option was used at compile time.
+
+Note-[URG-RDG] Report directory generated
+  Report written to directory urgReport
+
+==== code + functional coverage summary (urgReport/dashboard.txt) ====
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT GROUP  
+ 87.10  83.32  68.19  93.36 --      81.90  95.83 100.00 
+
+==== functional coverage per covergroup (urgReport/groups.txt) ====
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_burst   
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_wdata   
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_wtiming 
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_addr    
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_resp    
+==== assertions (urgReport/asserts.txt) ====
+Assertions
+
+
+Assertions by Category
+           ASSERT PROPERTIES SEQUENCES
+Total          75          0         0
+Category 0     75          0         0
+
+-------------------------------------------------------------------------------
+
+Assertions by Severity
+           ASSERT PROPERTIES SEQUENCES
+Total          75          0         0
+Severity 0     75          0         0
+
+-------------------------------------------------------------------------------
+
+Summary for Assertions
+                 NUMBER PERCENT
+Total Number         75  100.00
+Uncovered             5    6.67
+Success              70   93.33
+Failure               0    0.00
+Incomplete            0    0.00
+Without Attempts      2    2.67
+
+-------------------------------------------------------------------------------
+
+Detail Report for Assertions
+
+Assertions Uncovered:
+                       ASSERTIONS                       CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.mgr_if[0].u_sva.a_b_stable                                 0        0   452340              0        0          0
+top.mgr_if[1].u_sva.a_b_stable                                 0        0   452340              0        0          0
+top.sub_if[1].u_sva.a_aw_stable                                0        0   452340              0        0          0
+uvm_pkg.\uvm_reg_map::do_read .unnamed$$_0.unnamed$$_1         0        0        0              0        0          0
+uvm_pkg.\uvm_reg_map::do_write .unnamed$$_0.unnamed$$_1        0        0        0              0        0          0
+
+Assertions Success:
+                          ASSERTIONS                          CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.g_sub_sva[0].u_sub_sva.a_ar_region                               0        0   452340           1461        0          0
+top.g_sub_sva[0].u_sub_sva.a_ar_route                                0        0   452340           1461        0          0
+top.g_sub_sva[0].u_sub_sva.a_aw_region                               0        0   452340           1447        0          0
+top.g_sub_sva[0].u_sub_sva.a_aw_route                                0        0   452340           1447        0          0
+top.g_sub_sva[0].u_sub_sva.a_rd_issue_limit                          0        0   452340         452204        0          0
+top.g_sub_sva[0].u_sub_sva.a_wr_issue_limit                          0        0   452340         452204        0          0
+top.g_sub_sva[1].u_sub_sva.a_ar_region                               0        0   452340           1581        0          0
+top.g_sub_sva[1].u_sub_sva.a_ar_route                                0        0   452340           1581        0          0
+top.g_sub_sva[1].u_sub_sva.a_aw_region                               0        0   452340           1421        0          0
+top.g_sub_sva[1].u_sub_sva.a_aw_route                                0        0   452340           1421        0          0
+top.g_sub_sva[1].u_sub_sva.a_rd_issue_limit                          0        0   452340         452204        0          0
+top.g_sub_sva[1].u_sub_sva.a_wr_issue_limit                          0        0   452340         452204        0          0
+top.mgr_if[0].u_sva.a_ar_known                                       0        0   452340           6153        0          0
+top.mgr_if[0].u_sva.a_ar_legal                                       0        0   452340           6153        0          0
+top.mgr_if[0].u_sva.a_ar_stable                                      0        0   452340           4606        0          0
+top.mgr_if[0].u_sva.a_aw_known                                       0        0   452340          48377        0          0
+top.mgr_if[0].u_sva.a_aw_legal                                       0        0   452340          48377        0          0
+top.mgr_if[0].u_sva.a_aw_stable                                      0        0   452340          46879        0          0
+top.mgr_if[0].u_sva.a_b_after_aw                                     0        0   452340           1498        0          0
+top.mgr_if[0].u_sva.a_b_after_wlast                                  0        0   452340           1498        0          0
+Full reports: urgReport/groups.txt + grp*.txt (bins), asserts.txt, dashboard.html (browser)
+text reports copied to results/fixed/

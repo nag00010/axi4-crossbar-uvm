@@ -1,0 +1,127 @@
+axi_smoke_test  seed 5985497  : TEST PASSED  (32 transactions checked)
+axi_routing_test  seed 5985497  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985498  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985499  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985500  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985501  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985502  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985503  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985504  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985505  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985506  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985507  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985508  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985509  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985510  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985511  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985512  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985513  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985514  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985515  : TEST PASSED  (200 transactions checked)
+axi_routing_test  seed 5985516  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985497  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985498  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985499  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985500  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985501  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985502  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985503  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985504  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985505  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985506  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985507  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985508  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985509  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985510  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985511  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985512  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985513  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985514  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985515  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 5985516  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2000  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2001  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2002  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2003  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2004  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2005  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2006  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2007  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2008  : TEST PASSED  (200 transactions checked)
+axi_cov_test  seed 2009  : TEST PASSED  (200 transactions checked)
+axi_boundary_test  seed 5985497  : TEST PASSED  (36 transactions checked)
+axi_boundary_test  seed 1000  : TEST PASSED  (36 transactions checked)
+axi_decerr_test  seed 5985497  : UVM_FATAL tb/test/axi_base_test.sv(80) @ 5000000: uvm_test_top [TIMEOUT  (0 transactions checked)
+==== code + functional coverage summary (urgReport/dashboard.txt) ====
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT GROUP  
+ 86.40  83.05  69.22  83.98 --      82.18 100.00 100.00 
+
+==== functional coverage per covergroup (urgReport/groups.txt) ====
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_burst   
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_wdata   
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_wtiming 
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_addr    
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_resp    
+==== assertions (urgReport/asserts.txt) ====
+Assertions
+
+
+Assertions by Category
+           ASSERT PROPERTIES SEQUENCES
+Total          75          0         0
+Category 0     75          0         0
+
+-------------------------------------------------------------------------------
+
+Assertions by Severity
+           ASSERT PROPERTIES SEQUENCES
+Total          75          0         0
+Severity 0     75          0         0
+
+-------------------------------------------------------------------------------
+
+Summary for Assertions
+                 NUMBER PERCENT
+Total Number         75  100.00
+Uncovered             2    2.67
+Success              73   97.33
+Failure               1    1.33
+Incomplete            2    2.67
+Without Attempts      2    2.67
+
+-------------------------------------------------------------------------------
+
+Detail Report for Assertions
+
+Assertions Uncovered:
+                       ASSERTIONS                       CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+uvm_pkg.\uvm_reg_map::do_read .unnamed$$_0.unnamed$$_1         0        0        0              0        0          0
+uvm_pkg.\uvm_reg_map::do_write .unnamed$$_0.unnamed$$_1        0        0        0              0        0          0
+
+Assertions Success:
+                          ASSERTIONS                          CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.g_sub_sva[0].u_sub_sva.a_ar_region                               0        0  1290977           3727        0          0
+top.g_sub_sva[0].u_sub_sva.a_ar_route                                0        0  1290977           3727        0          0
+top.g_sub_sva[0].u_sub_sva.a_aw_region                               0        0  1290977           3538        0          0
+top.g_sub_sva[0].u_sub_sva.a_aw_route                                0        0  1290977           3538        0          0
+top.g_sub_sva[0].u_sub_sva.a_rd_issue_limit                          0        0  1290977        1290761        0          0
+top.g_sub_sva[0].u_sub_sva.a_wr_issue_limit                          0        0  1290977        1290761        0          0
+top.g_sub_sva[1].u_sub_sva.a_ar_region                               0        0  1290977           4087        0          0
+top.g_sub_sva[1].u_sub_sva.a_ar_route                                0        0  1290977           4087        0          0
+top.g_sub_sva[1].u_sub_sva.a_aw_region                               0        0  1290977           3814        0          0
+top.g_sub_sva[1].u_sub_sva.a_aw_route                                0        0  1290977           3814        0          0
+top.g_sub_sva[1].u_sub_sva.a_rd_issue_limit                          0        0  1290977        1290761        0          0
+top.g_sub_sva[1].u_sub_sva.a_wr_issue_limit                          0        0  1290977        1290761        0          0
+top.mgr_if[0].u_sva.a_ar_known                                       0        0  1290977          10291        0          0
+top.mgr_if[0].u_sva.a_ar_legal                                       0        0  1290977          10291        0          0
+top.mgr_if[0].u_sva.a_ar_stable                                      0        0  1290977           7725        0          0
+top.mgr_if[0].u_sva.a_aw_known                                       0        0  1290977         129442        0          0
+top.mgr_if[0].u_sva.a_aw_legal                                       0        0  1290977         129442        0          0
+top.mgr_if[0].u_sva.a_aw_stable                                      0        0  1290977         126953        0          1
+top.mgr_if[0].u_sva.a_b_after_aw                                     0        0  1290977           3669        0          0
+top.mgr_if[0].u_sva.a_b_after_wlast                                  0        0  1290977           3667        2          0
+top.mgr_if[0].u_sva.a_b_known                                        0        0  1290977           3669        0          0
+top.mgr_if[0].u_sva.a_b_stable                                       0        0  1290977           1181        0          0
+top.mgr_if[0].u_sva.a_r_known                                        0        0  1290977         487814        0          0
+Full reports: urgReport/groups.txt + grp*.txt (bins), asserts.txt, dashboard.html (browser)

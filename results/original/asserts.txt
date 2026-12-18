@@ -1,0 +1,129 @@
+Assertions
+
+
+Assertions by Category
+           ASSERT PROPERTIES SEQUENCES
+Total          75          0         0
+Category 0     75          0         0
+
+-------------------------------------------------------------------------------
+
+Assertions by Severity
+           ASSERT PROPERTIES SEQUENCES
+Total          75          0         0
+Severity 0     75          0         0
+
+-------------------------------------------------------------------------------
+
+Summary for Assertions
+                 NUMBER PERCENT
+Total Number         75  100.00
+Uncovered             2    2.67
+Success              73   97.33
+Failure               2    2.67
+Incomplete            4    5.33
+Without Attempts      2    2.67
+
+-------------------------------------------------------------------------------
+
+Detail Report for Assertions
+
+Assertions Uncovered:
+                       ASSERTIONS                       CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+uvm_pkg.\uvm_reg_map::do_read .unnamed$$_0.unnamed$$_1         0        0        0              0        0          0
+uvm_pkg.\uvm_reg_map::do_write .unnamed$$_0.unnamed$$_1        0        0        0              0        0          0
+
+Assertions Success:
+                          ASSERTIONS                          CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.g_sub_sva[0].u_sub_sva.a_ar_region                               0        0  1391963           3759        0          0
+top.g_sub_sva[0].u_sub_sva.a_ar_route                                0        0  1391963           3759        0          0
+top.g_sub_sva[0].u_sub_sva.a_aw_region                               0        0  1391963           3546        0          0
+top.g_sub_sva[0].u_sub_sva.a_aw_route                                0        0  1391963           3546        0          0
+top.g_sub_sva[0].u_sub_sva.a_rd_issue_limit                          0        0  1391963        1391739        0          0
+top.g_sub_sva[0].u_sub_sva.a_wr_issue_limit                          0        0  1391963        1391739        0          0
+top.g_sub_sva[1].u_sub_sva.a_ar_region                               0        0  1391963           4060        0          0
+top.g_sub_sva[1].u_sub_sva.a_ar_route                                0        0  1391963           4060        0          0
+top.g_sub_sva[1].u_sub_sva.a_aw_region                               0        0  1391963           3816        0          0
+top.g_sub_sva[1].u_sub_sva.a_aw_route                                0        0  1391963           3816        0          0
+top.g_sub_sva[1].u_sub_sva.a_rd_issue_limit                          0        0  1391963        1391739        0          0
+top.g_sub_sva[1].u_sub_sva.a_wr_issue_limit                          0        0  1391963        1391739        0          0
+top.mgr_if[0].u_sva.a_ar_known                                       0        0  1391963          10321        0          0
+top.mgr_if[0].u_sva.a_ar_legal                                       0        0  1391963          10321        0          0
+top.mgr_if[0].u_sva.a_ar_stable                                      0        0  1391963           7748        0          0
+top.mgr_if[0].u_sva.a_aw_known                                       0        0  1391963         234748        0          0
+top.mgr_if[0].u_sva.a_aw_legal                                       0        0  1391963         234748        0          0
+top.mgr_if[0].u_sva.a_aw_stable                                      0        0  1391963         232251        0          2
+top.mgr_if[0].u_sva.a_b_after_aw                                     0        0  1391963           3688        0          0
+top.mgr_if[0].u_sva.a_b_after_wlast                                  0        0  1391963           3678       10          0
+top.mgr_if[0].u_sva.a_b_known                                        0        0  1391963           3688        0          0
+top.mgr_if[0].u_sva.a_b_stable                                       0        0  1391963           1193        0          0
+top.mgr_if[0].u_sva.a_r_known                                        0        0  1391963         488222        0          0
+top.mgr_if[0].u_sva.a_r_stable                                       0        0  1391963         295499        0          0
+top.mgr_if[0].u_sva.a_reset_valid_low                                0        0  1391963            224        0          0
+top.mgr_if[0].u_sva.a_w_known                                        0        0  1391963         533645        0          0
+top.mgr_if[0].u_sva.a_w_stable                                       0        0  1391963         355980        0          2
+top.mgr_if[1].u_sva.a_ar_known                                       0        0  1391963          10288        0          0
+top.mgr_if[1].u_sva.a_ar_legal                                       0        0  1391963          10288        0          0
+top.mgr_if[1].u_sva.a_ar_stable                                      0        0  1391963           7726        0          0
+top.mgr_if[1].u_sva.a_aw_known                                       0        0  1391963         221293        0          0
+top.mgr_if[1].u_sva.a_aw_legal                                       0        0  1391963         221293        0          0
+top.mgr_if[1].u_sva.a_aw_stable                                      0        0  1391963         218789        0          1
+top.mgr_if[1].u_sva.a_b_after_aw                                     0        0  1391963           3727        0          0
+top.mgr_if[1].u_sva.a_b_after_wlast                                  0        0  1391963           3683       44          0
+top.mgr_if[1].u_sva.a_b_known                                        0        0  1391963           3727        0          0
+top.mgr_if[1].u_sva.a_b_stable                                       0        0  1391963           1224        0          0
+top.mgr_if[1].u_sva.a_r_known                                        0        0  1391963         469940        0          0
+top.mgr_if[1].u_sva.a_r_stable                                       0        0  1391963         286102        0          0
+top.mgr_if[1].u_sva.a_reset_valid_low                                0        0  1391963            224        0          0
+top.mgr_if[1].u_sva.a_w_known                                        0        0  1391963         531181        0          0
+top.mgr_if[1].u_sva.a_w_stable                                       0        0  1391963         348277        0          1
+top.sub_if[0].u_sva.a_ar_known                                       0        0  1391963           3759        0          0
+top.sub_if[0].u_sva.a_ar_legal                                       0        0  1391963           3759        0          0
+top.sub_if[0].u_sva.a_ar_stable                                      0        0  1391963           1270        0          0
+top.sub_if[0].u_sva.a_aw_known                                       0        0  1391963           3546        0          0
+top.sub_if[0].u_sva.a_aw_legal                                       0        0  1391963           3546        0          0
+top.sub_if[0].u_sva.a_aw_stable                                      0        0  1391963           1152        0          0
+top.sub_if[0].u_sva.a_b_after_aw                                     0        0  1391963           4788        0          0
+top.sub_if[0].u_sva.a_b_after_wlast                                  0        0  1391963           4788        0          0
+top.sub_if[0].u_sva.a_b_known                                        0        0  1391963           4788        0          0
+top.sub_if[0].u_sva.a_b_stable                                       0        0  1391963           2394        0          0
+top.sub_if[0].u_sva.a_r_known                                        0        0  1391963         463042        0          0
+top.sub_if[0].u_sva.a_r_stable                                       0        0  1391963         280458        0          0
+top.sub_if[0].u_sva.a_reset_valid_low                                0        0  1391963            224        0          0
+top.sub_if[0].u_sva.a_w_known                                        0        0  1391963         435872        0          0
+top.sub_if[0].u_sva.a_w_stable                                       0        0  1391963         255990        0          0
+top.sub_if[1].u_sva.a_ar_known                                       0        0  1391963           4060        0          0
+top.sub_if[1].u_sva.a_ar_legal                                       0        0  1391963           4060        0          0
+top.sub_if[1].u_sva.a_ar_stable                                      0        0  1391963           1419        0          0
+top.sub_if[1].u_sva.a_aw_known                                       0        0  1391963           3816        0          0
+top.sub_if[1].u_sva.a_aw_legal                                       0        0  1391963           3816        0          0
+top.sub_if[1].u_sva.a_aw_stable                                      0        0  1391963           1219        0          0
+top.sub_if[1].u_sva.a_b_after_aw                                     0        0  1391963           5194        0          0
+top.sub_if[1].u_sva.a_b_after_wlast                                  0        0  1391963           5194        0          0
+top.sub_if[1].u_sva.a_b_known                                        0        0  1391963           5194        0          0
+top.sub_if[1].u_sva.a_b_stable                                       0        0  1391963           2597        0          0
+top.sub_if[1].u_sva.a_r_known                                        0        0  1391963         490093        0          0
+top.sub_if[1].u_sva.a_r_stable                                       0        0  1391963         296124        0          0
+top.sub_if[1].u_sva.a_reset_valid_low                                0        0  1391963            224        0          0
+top.sub_if[1].u_sva.a_w_known                                        0        0  1391963         436030        0          0
+top.sub_if[1].u_sva.a_w_stable                                       0        0  1391963         255409        0          0
+uvm_pkg.\uvm_component_name_check_visitor::visit .unnamed$$_0        0        0     3360           3360        0          0
+
+Assertions Failure:
+             ASSERTIONS             CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.mgr_if[0].u_sva.a_b_after_wlast        0        0  1391963           3678       10          0
+top.mgr_if[1].u_sva.a_b_after_wlast        0        0  1391963           3683       44          0
+
+Assertions Incomplete:
+           ASSERTIONS           CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+top.mgr_if[0].u_sva.a_aw_stable        0        0  1391963         232251        0          2
+top.mgr_if[0].u_sva.a_w_stable         0        0  1391963         355980        0          2
+top.mgr_if[1].u_sva.a_aw_stable        0        0  1391963         218789        0          1
+top.mgr_if[1].u_sva.a_w_stable         0        0  1391963         348277        0          1
+
+Assertions Without Attempts:
+                       ASSERTIONS                       CATEGORY SEVERITY ATTEMPTS REAL SUCCESSES FAILURES INCOMPLETE
+uvm_pkg.\uvm_reg_map::do_read .unnamed$$_0.unnamed$$_1         0        0        0              0        0          0
+uvm_pkg.\uvm_reg_map::do_write .unnamed$$_0.unnamed$$_1        0        0        0              0        0          0
+
+

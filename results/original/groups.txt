@@ -1,0 +1,16 @@
+Testbench Group List
+
+Total Groups Coverage Summary 
+SCORE  INST SCORE WEIGHT 
+100.00 100.00     1      
+
+
+Total groups in report: 5
+-------------------------------------------------------------------------------
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                                 
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_burst   
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_wdata   
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_wtiming 
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_addr    
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_resp    
+

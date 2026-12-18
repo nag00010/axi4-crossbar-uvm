@@ -1,0 +1,21 @@
+# VCS / URG / DVE generated files
+simv
+simv.daidir/
+simv.vdb/
+csrc/
+ucli.key
+vc_hdrs.h
+DVEfiles/
+*.vpd
+*.log
+urgReport/
+tapi_xml_writer.log
+cm.log
+# presentation working files (the deck is published separately)
+deck/
+logs/
+slide_notes.md
+# report drafts (the submitted PDF is attached separately)
+report/*.docx
+report/*.pdf
+.DS_Store

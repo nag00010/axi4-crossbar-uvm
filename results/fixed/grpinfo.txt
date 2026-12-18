@@ -1,0 +1,1184 @@
+Group : axi_tb_pkg::axi_coverage::cg_burst
+
+===============================================================================
+Group : axi_tb_pkg::axi_coverage::cg_burst
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING 
+100.00 100.00    1      100    1        1            64           64            
+
+
+Source File(s) : 
+
+/home/nag00010/EE8350/axi_xbar_project/tb/env/axi_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME                
+100.00 1      100    1        64           64            top.me.obj.cg_burst 
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   axi_tb_pkg::axi_coverage::cg_burst
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 17       0         17      100.00  
+Crosses   8        0         8       100.00  
+
+
+Variables for Group  axi_tb_pkg::axi_coverage::cg_burst
+
+
+VARIABLE    EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_burst    3        0         3       100.00  100  1      1        0                    
+cp_len      5        0         5       100.00  100  1      1        0                    
+cp_wrap_len 4        0         4       100.00  100  1      1        0                    
+cp_size     3        0         3       100.00  100  1      1        0                    
+cp_align    2        0         2       100.00  100  1      1        0                    
+
+
+Crosses for Group  axi_tb_pkg::axi_coverage::cg_burst
+
+
+CROSS       EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+x_burst_len 8        0         8       100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_burst
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_burst
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+wrap  960   1        
+incr  3553  1        
+fixed 1576  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_len
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for cp_len
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+b256    487   1        
+b17_255 1310  1        
+b16     603   1        
+b2_15   2404  1        
+one     1285  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_wrap_len
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_wrap_len
+
+
+Bins
+
+NAME COUNT AT LEAST 
+w16  291   1        
+w8   215   1        
+w4   233   1        
+w2   221   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_size
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_size
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+byte4 2076  1        
+byte2 1991  1        
+byte1 2022  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_align
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_align
+
+
+Bins
+
+NAME      COUNT AT LEAST 
+unaligned 2137  1        
+aligned   2992  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross x_burst_len
+
+
+Samples crossed: cp_burst cp_len
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              8        0         8       100.00          
+Automatically Generated Cross Bins 8        0         8       100.00          
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for x_burst_len
+
+
+Bins
+
+cp_burst cp_len  COUNT AT LEAST 
+incr     b256    487   1        
+incr     b17_255 1310  1        
+incr     b16     177   1        
+incr     b2_15   917   1        
+incr     one     662   1        
+fixed    b16     135   1        
+fixed    b2_15   818   1        
+fixed    one     623   1        
+
+
+User Defined Cross Bins for x_burst_len
+
+
+Excluded/Illegal bins
+
+NAME       COUNT STATUS   
+wrap_any   0     Excluded 
+fixed_long 0     Excluded 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : top.me.obj.cg_burst
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                               
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_burst 
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   top.me.obj.cg_burst
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 17       0         17      100.00  
+Crosses   8        0         8       100.00  
+
+
+Variables for Group Instance  top.me.obj.cg_burst
+
+
+VARIABLE    EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_burst    3        0         3       100.00  100  1      1        0                    
+cp_len      5        0         5       100.00  100  1      1        0                    
+cp_wrap_len 4        0         4       100.00  100  1      1        0                    
+cp_size     3        0         3       100.00  100  1      1        0                    
+cp_align    2        0         2       100.00  100  1      1        0                    
+
+
+Crosses for Group Instance  top.me.obj.cg_burst
+
+
+CROSS       EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+x_burst_len 8        0         8       100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_burst
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_burst
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+wrap  960   1        
+incr  3553  1        
+fixed 1576  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_len
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for cp_len
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+b256    487   1        
+b17_255 1310  1        
+b16     603   1        
+b2_15   2404  1        
+one     1285  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_wrap_len
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_wrap_len
+
+
+Bins
+
+NAME COUNT AT LEAST 
+w16  291   1        
+w8   215   1        
+w4   233   1        
+w2   221   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_size
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_size
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+byte4 2076  1        
+byte2 1991  1        
+byte1 2022  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_align
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_align
+
+
+Bins
+
+NAME      COUNT AT LEAST 
+unaligned 2137  1        
+aligned   2992  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross x_burst_len
+
+
+Samples crossed: cp_burst cp_len
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              8        0         8       100.00          
+Automatically Generated Cross Bins 8        0         8       100.00          
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for x_burst_len
+
+
+Bins
+
+cp_burst cp_len  COUNT AT LEAST 
+incr     b256    487   1        
+incr     b17_255 1310  1        
+incr     b16     177   1        
+incr     b2_15   917   1        
+incr     one     662   1        
+fixed    b16     135   1        
+fixed    b2_15   818   1        
+fixed    one     623   1        
+
+
+User Defined Cross Bins for x_burst_len
+
+
+Excluded/Illegal bins
+
+NAME       COUNT STATUS   
+wrap_any   0     Excluded 
+fixed_long 0     Excluded 
+
+
+Group : axi_tb_pkg::axi_coverage::cg_wdata
+
+===============================================================================
+Group : axi_tb_pkg::axi_coverage::cg_wdata
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING 
+100.00 100.00    1      100    1        1            64           64            
+
+
+Source File(s) : 
+
+/home/nag00010/EE8350/axi_xbar_project/tb/env/axi_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME                
+100.00 1      100    1        64           64            top.me.obj.cg_wdata 
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   axi_tb_pkg::axi_coverage::cg_wdata
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 9        0         9       100.00  
+
+
+Variables for Group  axi_tb_pkg::axi_coverage::cg_wdata
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_strb  5        0         5       100.00  100  1      1        0                    
+cp_beat  4        0         4       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_strb
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for cp_strb
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+none  11302 1        
+other 3564  1        
+two   47839 1        
+one   60291 1        
+all   37050 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_beat
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_beat
+
+
+Bins
+
+NAME   COUNT  AT LEAST 
+only   617    1        
+last   2347   1        
+middle 154735 1        
+first  2347   1        
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : top.me.obj.cg_wdata
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                               
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_wdata 
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   top.me.obj.cg_wdata
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 9        0         9       100.00  
+
+
+Variables for Group Instance  top.me.obj.cg_wdata
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_strb  5        0         5       100.00  100  1      1        0                    
+cp_beat  4        0         4       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_strb
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for cp_strb
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+none  11302 1        
+other 3564  1        
+two   47839 1        
+one   60291 1        
+all   37050 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_beat
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_beat
+
+
+Bins
+
+NAME   COUNT  AT LEAST 
+only   617    1        
+last   2347   1        
+middle 154735 1        
+first  2347   1        
+
+
+Group : axi_tb_pkg::axi_coverage::cg_wtiming
+
+===============================================================================
+Group : axi_tb_pkg::axi_coverage::cg_wtiming
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING 
+100.00 100.00    1      100    1        1            64           64            
+
+
+Source File(s) : 
+
+/home/nag00010/EE8350/axi_xbar_project/tb/env/axi_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME                  
+100.00 1      100    1        64           64            top.me.obj.cg_wtiming 
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   axi_tb_pkg::axi_coverage::cg_wtiming
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 3        0         3       100.00  
+
+
+Variables for Group  axi_tb_pkg::axi_coverage::cg_wtiming
+
+
+VARIABLE   EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_w_vs_aw 3        0         3       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_w_vs_aw
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_w_vs_aw
+
+
+Bins
+
+NAME       COUNT AT LEAST 
+w_after    936   1        
+same_cycle 1314  1        
+w_before   714   1        
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : top.me.obj.cg_wtiming
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                                 
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_wtiming 
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   top.me.obj.cg_wtiming
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 3        0         3       100.00  
+
+
+Variables for Group Instance  top.me.obj.cg_wtiming
+
+
+VARIABLE   EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_w_vs_aw 3        0         3       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_w_vs_aw
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_w_vs_aw
+
+
+Bins
+
+NAME       COUNT AT LEAST 
+w_after    936   1        
+same_cycle 1314  1        
+w_before   714   1        
+
+
+Group : axi_tb_pkg::axi_coverage::cg_addr
+
+===============================================================================
+Group : axi_tb_pkg::axi_coverage::cg_addr
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING 
+100.00 100.00    1      100    1        1            64           64            
+
+
+Source File(s) : 
+
+/home/nag00010/EE8350/axi_xbar_project/tb/env/axi_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME               
+100.00 1      100    1        64           64            top.me.obj.cg_addr 
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   axi_tb_pkg::axi_coverage::cg_addr
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 16       0         16      100.00  
+Crosses   16       0         16      100.00  
+
+
+Variables for Group  axi_tb_pkg::axi_coverage::cg_addr
+
+
+VARIABLE    EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_dir      2        0         2       100.00  100  1      1        0                    
+cp_mgr      2        0         2       100.00  100  1      1        0                    
+cp_target   4        0         4       100.00  100  1      1        0                    
+cp_boundary 8        0         8       100.00  100  1      1        0                    
+
+
+Crosses for Group  axi_tb_pkg::axi_coverage::cg_addr
+
+
+CROSS            EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+x_mgr_target_dir 16       0         16      100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_dir
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_dir
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+write 2964  1        
+read  3125  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_mgr
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_mgr
+
+
+Bins
+
+NAME COUNT AT LEAST 
+m1   3044  1        
+m0   3045  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_target
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_target
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+upper 91    1        
+sub1  3000  1        
+gap   95    1        
+sub0  2903  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_boundary
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_boundary
+
+
+Bins
+
+NAME      COUNT AT LEAST 
+up_last   1     1        
+up_first  2     1        
+s1_last   4     1        
+s1_first  4     1        
+gap_last  1     1        
+gap_first 2     1        
+s0_last   4     1        
+s0_first  4     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross x_mgr_target_dir
+
+
+Samples crossed: cp_mgr cp_target cp_dir
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 16       0         16      100.00          
+
+
+Automatically Generated Cross Bins for x_mgr_target_dir
+
+
+Bins
+
+cp_mgr cp_target cp_dir COUNT AT LEAST 
+m1     upper     write  28    1        
+m1     upper     read   24    1        
+m1     sub1      write  695   1        
+m1     sub1      read   781   1        
+m1     gap       write  20    1        
+m1     gap       read   25    1        
+m1     sub0      write  723   1        
+m1     sub0      read   748   1        
+m0     upper     write  23    1        
+m0     upper     read   16    1        
+m0     sub1      write  726   1        
+m0     sub1      read   798   1        
+m0     gap       write  27    1        
+m0     gap       read   23    1        
+m0     sub0      write  722   1        
+m0     sub0      read   710   1        
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : top.me.obj.cg_addr
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                              
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_addr 
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   top.me.obj.cg_addr
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 16       0         16      100.00  
+Crosses   16       0         16      100.00  
+
+
+Variables for Group Instance  top.me.obj.cg_addr
+
+
+VARIABLE    EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_dir      2        0         2       100.00  100  1      1        0                    
+cp_mgr      2        0         2       100.00  100  1      1        0                    
+cp_target   4        0         4       100.00  100  1      1        0                    
+cp_boundary 8        0         8       100.00  100  1      1        0                    
+
+
+Crosses for Group Instance  top.me.obj.cg_addr
+
+
+CROSS            EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+x_mgr_target_dir 16       0         16      100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_dir
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_dir
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+write 2964  1        
+read  3125  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_mgr
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_mgr
+
+
+Bins
+
+NAME COUNT AT LEAST 
+m1   3044  1        
+m0   3045  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_target
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_target
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+upper 91    1        
+sub1  3000  1        
+gap   95    1        
+sub0  2903  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_boundary
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_boundary
+
+
+Bins
+
+NAME      COUNT AT LEAST 
+up_last   1     1        
+up_first  2     1        
+s1_last   4     1        
+s1_first  4     1        
+gap_last  1     1        
+gap_first 2     1        
+s0_last   4     1        
+s0_first  4     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross x_mgr_target_dir
+
+
+Samples crossed: cp_mgr cp_target cp_dir
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 16       0         16      100.00          
+
+
+Automatically Generated Cross Bins for x_mgr_target_dir
+
+
+Bins
+
+cp_mgr cp_target cp_dir COUNT AT LEAST 
+m1     upper     write  28    1        
+m1     upper     read   24    1        
+m1     sub1      write  695   1        
+m1     sub1      read   781   1        
+m1     gap       write  20    1        
+m1     gap       read   25    1        
+m1     sub0      write  723   1        
+m1     sub0      read   748   1        
+m0     upper     write  23    1        
+m0     upper     read   16    1        
+m0     sub1      write  726   1        
+m0     sub1      read   798   1        
+m0     gap       write  27    1        
+m0     gap       read   23    1        
+m0     sub0      write  722   1        
+m0     sub0      read   710   1        
+
+
+Group : axi_tb_pkg::axi_coverage::cg_resp
+
+===============================================================================
+Group : axi_tb_pkg::axi_coverage::cg_resp
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING 
+100.00 100.00    1      100    1        1            64           64            
+
+
+Source File(s) : 
+
+/home/nag00010/EE8350/axi_xbar_project/tb/env/axi_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME               
+100.00 1      100    1        64           64            top.me.obj.cg_resp 
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   axi_tb_pkg::axi_coverage::cg_resp
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 5        0         5       100.00  
+Crosses   6        0         6       100.00  
+
+
+Variables for Group  axi_tb_pkg::axi_coverage::cg_resp
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_resp  3        0         3       100.00  100  1      1        0                    
+cp_dir   2        0         2       100.00  100  1      1        0                    
+
+
+Crosses for Group  axi_tb_pkg::axi_coverage::cg_resp
+
+
+CROSS      EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+x_resp_dir 6        0         6       100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_resp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_resp
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+decerr 186   1        
+slverr 188   1        
+okay   5715  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_dir
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_dir
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+write 2964  1        
+read  3125  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross x_resp_dir
+
+
+Samples crossed: cp_resp cp_dir
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 6        0         6       100.00          
+
+
+Automatically Generated Cross Bins for x_resp_dir
+
+
+Bins
+
+cp_resp cp_dir COUNT AT LEAST 
+decerr  write  98    1        
+decerr  read   88    1        
+slverr  write  99    1        
+slverr  read   89    1        
+okay    write  2767  1        
+okay    read   2948  1        
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : top.me.obj.cg_resp
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                              
+100.00 100.00    1      100    1        1            64           64                    axi_tb_pkg::axi_coverage::cg_resp 
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   top.me.obj.cg_resp
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 5        0         5       100.00  
+Crosses   6        0         6       100.00  
+
+
+Variables for Group Instance  top.me.obj.cg_resp
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_resp  3        0         3       100.00  100  1      1        0                    
+cp_dir   2        0         2       100.00  100  1      1        0                    
+
+
+Crosses for Group Instance  top.me.obj.cg_resp
+
+
+CROSS      EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+x_resp_dir 6        0         6       100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_resp
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_resp
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+decerr 186   1        
+slverr 188   1        
+okay   5715  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_dir
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_dir
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+write 2964  1        
+read  3125  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross x_resp_dir
+
+
+Samples crossed: cp_resp cp_dir
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 6        0         6       100.00          
+
+
+Automatically Generated Cross Bins for x_resp_dir
+
+
+Bins
+
+cp_resp cp_dir COUNT AT LEAST 
+decerr  write  98    1        
+decerr  read   88    1        
+slverr  write  99    1        
+slverr  read   89    1        
+okay    write  2767  1        
+okay    read   2948  1        
+
+
